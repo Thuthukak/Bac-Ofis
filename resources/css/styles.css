@@ -1,0 +1,101 @@
+brand primary variable and brand secondary variable */
+:root {
+  --brand-primary: #0c1b3b;
+  --brand-secondary: #194b8d;
+}
+/* General styles */
+.apex-text-primary {
+  color: #0c1b3b;
+}
+.apex-text-secondary {
+  color: #194b8d;
+}
+.bg-apex-primary {
+  background-color: #0c1b3b;
+}
+.bg-apex-secondary {
+  background-color: #194b8d;
+}
+.text-apex-primary {
+  color: #0c1b3b;
+}
+.text-apex-secondary {
+  color: #194b8d;
+}
+.text-apex-gray {
+  color: #1d1d1d;
+}
+.text-apex-danger {
+  color: #9c010e;
+}
+.apex-hover-effect {
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+.apex-hover-effect:hover {
+  background-color: rgba(161, 160, 90, 0.459);
+  transform: translateX(2px);
+}
+.apex-btn {
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none; /* Remove default button border */
+}
+.apex-btn-sm {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none; /* Remove default button border */
+}
+.apex-btn-primary {
+  background-color: #2580e9;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.apex-btn-primary:hover {
+  background-color: #22d3ee;
+}
+.apex-btn-outline-secondary {
+  background-color: transparent;
+  color: #22d3ee;
+  border: 2px solid #22d3ee;
+}
+.apex-btn-outline-secondary:hover {
+  background-color: #2580e9;
+  color: white;
+}
+.apex-btn-outline-primary {
+  background-color: transparent;
+  color: #2580e9;
+  border: 2px solid #2580e9;
+}
+
+.apex-btn-secondary {
+  background-color: #22d3ee;
+  color: white;
+}
+.apex-btn-secondary:hover {
+  background-color: #2580e9;
+}
+.apex-btn-gray{
+  background-color: #0c1b3b;
+  color: white;
+}
+.apex-btn-gray:hover{
+  background-color: #4b4b4b;
+}
+.apex-btn-danger{
+  background-color: #9c010e;
+  color: white;
+}
+.apex-btn-danger:hover{
+  background-color: #c00111;
+}
+
+.mock-table { background: #0f2655dc}
+.mock-row:hover { background: #04205818; }
+.mock-table thead th {color: #888; text-transform: uppercase; background: #0f2655dc;}
+.mock-table thead th.sortable:hover { color: #e9e9e9; }

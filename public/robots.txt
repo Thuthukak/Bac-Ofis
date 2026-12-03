@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://neematradings.co.za/sitemap.xml
